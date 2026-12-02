@@ -1,4 +1,4 @@
-### Hi there 👋 😎 🇰🇪
+### 👋 😎 🇰🇪
 
 <!--
 **akabiru/akabiru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,6 +15,4 @@ Here are some ideas to get you started:
 - 💬 Ask me about anything Ruby! Always happy to engage on that. </br>
 -->
 
-🔭 OSS enthusiast
-🌱 #AlwaysBeLearning </br>
-📫 hey@akabiru.me </br>
+🔭 OSS enthusiast • 🌱 #AlwaysBeLearning • 📫 hey@akabiru.me
