@@ -12,9 +12,9 @@ Here are some ideas to get you started:
 - 💬 Ask me about anything Ruby! Always happy to engage on that.
 - 📫 How to reach me: hey@akabiru.me || [@akabiru_](https://twitter.com/akabiru_)!
 - ⚡ Fun fact: ...
+- 💬 Ask me about anything Ruby! Always happy to engage on that. </br>
 -->
 
 🔭 OSS enthusiast
 🌱 #AlwaysBeLearning </br>
-💬 Ask me about anything Ruby! Always happy to engage on that. </br>
-📫 How to reach me: hey@akabiru.me | [@_akabiru](https://twitter.com/_akabiru)! </br>
+📫 How to reach me: hey@akabiru.me </br>
