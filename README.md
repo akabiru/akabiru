@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 🔭 OSS enthusiast
 🌱 #AlwaysBeLearning </br>
-📫 How to reach me: hey@akabiru.me </br>
+📫 hey@akabiru.me </br>
